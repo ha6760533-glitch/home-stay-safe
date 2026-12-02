@@ -118,6 +118,12 @@ Sistem **Home Stay Safe** membagi hak akses ke dalam tiga peran utama (**Tamu**,
 
 ---
 
+## Drive
+**Link**
+https://drive.google.com/drive/u/1/folders/17AmeGv96DXXlIEXf1ACUZiEKtn6GsMGV
+
+---
+
 ## 💻 Panduan Instalasi & Menjalankan Aplikasi
 
 1. **Clone Repositori**
